@@ -1,0 +1,29 @@
+class Casio1
+{
+	int num1;
+	int num2;
+	String operation;
+	public Casio1()
+	{
+		num1=0;
+		num2=0;
+		operation="Nothing";
+		
+	}
+	public Casio1(int i,int j)
+	{
+		num1=i;
+		num2=j;
+		operation="Nothing";
+	}
+	public Casio1(int i,int j, String op)
+	{
+		num1=i;
+		num2=j;
+		operation=op;
+	}
+	
+}
+public class ConstructorOverloading {
+
+}
