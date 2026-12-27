@@ -1,25 +1,35 @@
-class Calcu
+class Calcu //super
 {
 	int add(int a, int b)
 	{
 		return a+b;
 	}
 }
-class AdvCalc extends Calcu
+class AdvCalc extends Calcu //child1
 {
-	double modulus(int a, int b)
+	int subtract(int a, int b)
 	{
-		return a%b;
+		return a-b;
+	}
+}
+class VeryAdvCalc extends AdvCalc
+{
+	
+	static double division(int a, int b)
+	{
+		return a/b;
 	}
 }
 
 
 public class InheritannceDemo 
 {
+	
 	public static void main(String[] args) 
 	{
-		AdvCalc c1= new AdvCalc();
+		VeryAdvCalc c1= new VeryAdvCalc();
 		System.out.println(c1.add(10,10));
-		System.out.println(c1.modulus(10, 10));
+		System.out.println(c1.subtract(10, 10));
+		System.out.println(VeryAdvCalc.division(10,2));
 	}
 }
