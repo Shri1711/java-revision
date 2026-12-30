@@ -14,16 +14,6 @@ class BBB  extends AAA
 		System.out.println("in BBB show "+in);
 	}
 }
-class CCC  extends AAA
-{
-	@Override
-	public void show(String in)
-	{
-		super.show("HI");
-		System.out.println("in BBB show "+in);
-	}
-}
-
 public class MethodOverriding 
 {
 	public static void main(String[] args) 
